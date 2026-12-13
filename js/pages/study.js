@@ -82,11 +82,9 @@
     '</div>';
   };
 
-  var groups = { main:["Hoofkarakters","Main characters"], home:["Huis op Coetzeesrus","Home on Coetzeesrus"], engel:["Engelsplaas","Engelsplaas"], school:["Skool","School"], community:["Gemeenskap","Community"] };
-
   function relMap() {
     var cols = [
-      [t("Raised her", "Maak haar groot"), ["lettie","at","family"]],
+      [t("Her family", "Haar gesin"), ["lettie","at","maaghretjie","attie"]],
       [t("Biological family", "Biologiese familie"), ["stefaans","oumies","dale"]],
       [t("Friends", "Vriende"), ["lindiwe","loisie","hanmarie"]],
       [t("Past and guidance", "Verlede en leiding"), ["jakob","merlin","buffel"]]
@@ -94,30 +92,6 @@
     return '<figure class="map" aria-label="' + t("Relationship diagram around Tina", "Verhoudingsdiagram rondom Tina") + '"><a class="map-root" href="#/characters/tina">Tina</a><div class="map-cols">' +
       cols.map(function (c) { return '<div class="map-col"><h3>' + c[0] + '</h3>' + c[1].map(function (id) { return '<a href="#/characters/' + id + '">' + esc(D.char(id).name) + '</a>'; }).join("") + '</div>'; }).join("") + '</div></figure>';
   }
-
-  D.pages.characters = function (id) {
-    var c = D.char(id);
-    if (!c) {
-      return D.pageHead(t("Characters", "Karakters"), p(["Wie is wie, en hoe hulle verbind is.","Who is who, and how they are connected."])) +
-        '<div class="wrap">' + relMap() + Object.keys(groups).map(function (g) {
-          return '<h2 class="group">' + tp(groups[g]) + '</h2><div class="grid">' + D.characters.filter(function (c) { return c.group === g; }).map(function (c) {
-            return '<article class="card"><h3><a href="#/characters/' + c.id + '">' + esc(c.name) + '</a></h3>' + p(c.intro) + '</article>';
-          }).join("") + '</div>';
-        }).join("") + D.sourceNote() + '</div>';
-    }
-    var sec = [["background", t("Background","Agtergrond")], ["role", t("Role in the story","Rol in die verhaal")], ["development", t("Character development","Karakterontwikkeling")], ["significance", t("Significance","Betekenis")]];
-    return D.pageHead(esc(c.name), p(c.intro, "big"), D.markButton("char:" + c.id) + '<a class="btn small" href="#/characters">' + t("All characters", "Alle karakters") + '</a>') +
-      '<div class="wrap split"><article>' +
-      (c.look ? block(t("Physical description", "Voorkoms"), p(c.look)) : '') +
-      (c.traits ? block(t("Personality", "Persoonlikheid"), '<div class="chips">' + c.traits.map(function (x) { return p(x); }).join("") + '</div>') : '') +
-      sec.map(function (s) { return c[s[0]] ? block(s[1], p(c[s[0]])) : ""; }).join("") +
-      (c.actions ? block(t("Important actions", "Belangrike dade"), list(c.actions)) : '') +
-      (c.rel ? block(t("Relationships", "Verhoudings"), list(c.rel)) : '') +
-      (c.note ? '<p class="source">' + esc(tp(c.note)) + '</p>' : '') + D.sourceNote() +
-      '</article><aside><div class="card"><h3>' + t("Important events involving this character", "Gebeure met hierdie karakter") + '</h3>' +
-      (D.events.filter(function (e) { return e.chars.indexOf(c.id) > -1; }).map(function (e) { return p(e.t); }).join("") || '<p class="muted">' + t("See the chapters below.", "Sien die hoofstukke hieronder.") + '</p>') +
-      '</div><div class="card"><h3>' + t("Appears in", "Verskyn in") + '</h3>' + D.chapterLinks(c.chapters) + '</div></aside></div>';
-  };
 
   D.pages.themes = function (id) {
     return D.pageHead(t("Themes", "Temas"), p(["Hoe die groot idees met die verhaal verbind.","How the big ideas connect to the story."])) +

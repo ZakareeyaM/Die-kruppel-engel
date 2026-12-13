@@ -88,14 +88,17 @@ DKE.characters = [
  {id:"andries", name:"Andries", group:"school", intro:["’n Ouer leerder wat Tina raad gee oor vervoer.","An older learner who advises Tina about transport."], chapters:[5]},
  {id:"april", name:"April", group:"school", intro:["’n Graad 12-leerder wat in ’n motorongeluk sterf. Die begrafnis ontsluit Tina se herinneringe.","A grade 12 learner who dies in a car accident. The funeral unlocks Tina’s memories."], chapters:[13]},
  {id:"bessie", name:"Tannie Bessie", group:"school", intro:["Die koshuiskok wat die litteken op Tina se hand raaksien.","The hostel cook who notices the scar on Tina’s hand."], chapters:[8]},
- {id:"family", name:"Maaghretjie en klein Attie", group:"home", intro:["Tina se jonger halfsuster en halfbroer.","Tina’s younger half-sister and half-brother."], chapters:[13,15]},
  {id:"lya", name:"Ant Lya", group:"engel", intro:["Stefaans se huishulp en Ant Ketlin se ma. Sy help met Tina se skoolgoed.","Stefaans’s domestic worker and Aunt Ketlin’s mother. She helps with Tina’s school things."], chapters:[1,3]},
- {id:"ketlin", name:"Ant Ketlin en Uncle David", group:"community", intro:["’n Egpaar in die dorp by wie Tina soms oorbly, al sukkel hulle finansieel.","A couple in town with whom Tina sometimes stays, although they struggle financially."], chapters:[4,5,9,14]},
  {id:"sanna", name:"Ant Sanna", group:"community", intro:["’n Familielid of buurvrou op die plaas; ma van Rosy en Evaan.","A relative or neighbour on the farm; mother of Rosy and Evaan."], chapters:[2,12]},
  {id:"ketot", name:"Oompie Ketôt", group:"community", intro:["Ant Sanna se man, wat in die Kersbakleiery betrokke raak.","Aunt Sanna’s husband, caught up in the Christmas fight."], chapters:[2]},
  {id:"evaan", name:"Evaan", group:"community", intro:["Ant Sanna se seun, wat tydens die bakleiery ’n mes uitpluk.","Aunt Sanna’s son, who pulls a knife during the fight."], chapters:[2]},
- {id:"police", name:"Sersant Seekoei en Konstabel Mpemba", group:"community", intro:["Die polisiemanne wat Tina oor Jakob ondervra.","The police officers who question Tina about Jakob."], chapters:[3]},
- {id:"debruyn", name:"Meneer De Bruyn", group:"community", intro:["Die Sondagskoolonderwyser wat Tina oor ’n Bybelvers vra.","The Sunday school teacher Tina asks about a Bible verse."], chapters:[11]}
+ {id:"debruyn", name:"Meneer De Bruyn", group:"community", intro:["Die Sondagskoolonderwyser wat Tina oor ’n Bybelvers vra.","The Sunday school teacher Tina asks about a Bible verse."], chapters:[11]},
+ {id:"maaghretjie", name:"Maaghretjie", group:"home", intro:["Tina se jonger halfsuster, Pa At en Ma Lettie se dogter.","Tina’s younger half-sister, daughter of Pa At and Ma Lettie."], chapters:[13,15]},
+ {id:"attie", name:"Klein Attie", group:"home", intro:["Tina se jonger halfbroer, Pa At en Ma Lettie se seun.","Tina’s younger half-brother, son of Pa At and Ma Lettie."], chapters:[3,15]},
+ {id:"ketlin", name:"Ant Ketlin", group:"community", intro:["Ant Lya se dogter; Tina bly by haar en Uncle David oor in die dorp.","Aunt Lya’s daughter; Tina stays over with her and Uncle David in town."], chapters:[4,5,9,14]},
+ {id:"david", name:"Uncle David", group:"community", intro:["Ant Ketlin se man.","Aunt Ketlin’s husband."], chapters:[4,5]},
+ {id:"seekoei", name:"Sersant Seekoei", group:"community", intro:["Die polisieman wat Tina oor Jakob ondervra.","The policeman who questions Tina about Jakob."], chapters:[3]},
+ {id:"mpemba", name:"Konstabel Mpemba", group:"community", intro:["Die konstabel wat saam met Sersant Seekoei kom.","The constable who comes with Sergeant Seekoei."], chapters:[3]}
 ];
 
 DKE.themes = [
@@ -194,6 +197,9 @@ DKE.notes = {
 };
 
 DKE.differences = [
+ ["Wie die koekiebesigheid in hoofstuk 8 staak: die Afrikaanse notas sê Loisie, die Engelse sê Hanmarie.","Who stops the biscuit business in chapter 8: the Afrikaans notes say Loisie, the English notes say Hanmarie."],
+ ["Of Tina vir Lindiwe en Loisie van die blommemeisie-rol vertel (h12): die Afrikaanse notas sê ja, die Engelse nee.","Whether Tina tells Lindiwe and Loisie about the flower-girl role (ch 12): the Afrikaans notes say yes, the English notes say no."],
+ ["April se geslag: die Engelse notas noem April ’n seun; die Afrikaanse notas gee geen geslag nie.","April’s gender: the English notes call April a boy; the Afrikaans notes give no gender."],
  ["Tina se graad: die hoofstuknotas sê graad 8; een karakterblad sê graad 9.","Tina’s grade: the chapter notes say grade 8; one character sheet says grade 9."],
  ["Jakob se hospitaal: Van Noodt of Kimberley.","Jakob’s hospital: Van Noodt or Kimberley."],
  ["Die slotoomblik: by die hoenderhokke, of in die bed by haar ma.","The final moment: by the chicken coops, or in bed with her mother."],

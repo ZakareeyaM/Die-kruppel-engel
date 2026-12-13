@@ -60,7 +60,7 @@ DKE.chapters = [
   ],
   events:[["Tina begin by die dorpskool.","Tina starts at the town school."],["Die polisie vra oor Jakob.","The police ask about Jakob."],["Tina droom weer van Jakob.","Tina dreams of Jakob again."]],
   development:["Tina kry nuwe kanse, maar Jakob se verhaal volg haar na die skool.","Tina gets new chances, but Jakob’s story follows her to school."],
-  chars:["tina","at","lettie","mevcoetzee","lya","dale","lindiwe","loisie","police","buffel","plaatjies"], themes:["education","identity","guilt"],
+  chars:["tina","at","lettie","mevcoetzee","lya","dale","lindiwe","loisie","seekoei","mpemba","buffel","plaatjies"], themes:["education","identity","guilt"],
   q:[
     [["Hoe help Tina haarself om die Afrikaanse vakterme te verstaan?","How does Tina help herself understand the Afrikaans subject terms?"],["Sy vergelyk haar Afrikaanse boek met Lindiwe se Engelse handboek tydens pouses.","She compares her Afrikaans book with Lindiwe’s English textbook during breaks."],1],
     [["Waarom is Pa At ontevrede oor die nuwe klere?","Why is Pa At unhappy about the new clothes?"],["Die klere kom van Engelsplaas. Hy voel Tina heul met die wit mense en dryf van haar eie gesin weg.","The clothes come from Engelsplaas. He feels Tina is siding with the white people and drifting from her own family."],2]
@@ -80,7 +80,7 @@ DKE.chapters = [
   ],
   events:[["Tina ontmoet Hanmarie.","Tina meets Hanmarie."],["Ruan se opmerking ontstel haar.","Ruan’s remark upsets her."],["Sy word gevra om vir die koerant te skryf.","She is asked to write for the newspaper."]],
   development:["Tina se talente word raakgesien, maar sy voel nog alleen.","Tina’s talents are noticed, but she still feels alone."],
-  chars:["tina","hanmarie","ketlin","dale","ruan","plaatjies","jakob"], themes:["acceptance","belonging","race"],
+  chars:["tina","hanmarie","ketlin","david","dale","ruan","plaatjies","jakob"], themes:["acceptance","belonging","race"],
   q:[
     [["Waarom is Tina se vreugde oor die skoolkoerant gemeng met hartseer?","Why is Tina’s joy about the school newspaper mixed with sadness?"],["Sy het niemand om die goeie nuus mee te deel nie. Dit wys hoe alleen sy voel.","She has nobody to share the good news with. It shows how alone she feels."],2]
   ]},
@@ -99,7 +99,7 @@ DKE.chapters = [
   ],
   events:[["Tina vra Stefaans vir ’n rygeleentheid.","Tina asks Stefaans for a lift."],["Die gesin is verbaas en stil.","The family is surprised and silent."]],
   development:["Tina en Stefaans bring vir die eerste keer tyd saam deur, al is dit ongemaklik.","Tina and Stefaans spend time together, although it is awkward."],
-  chars:["tina","stefaans","loisie","ketlin","lettie","at","andries"], themes:["poverty","acceptance","identity"],
+  chars:["tina","stefaans","loisie","ketlin","david","lettie","at","andries"], themes:["poverty","acceptance","identity"],
   q:[
     [["Hoekom wil Tina nie by Ant Ketlin oorbly nie?","Why does Tina not want to stay over with Aunt Ketlin?"],["Ant Ketlin-hulle sukkel finansieel en moet haar dan ook voed.","Aunt Ketlin’s family struggle financially and would have to feed her too."],1],
     [["Wat suggereer Stefaans se houding wanneer hy Tina sien?","What does Stefaans’s manner suggest when he sees Tina?"],["Hy is nog huiwerig om openlik verantwoordelikheid vir haar te neem.","He is still reluctant to take responsibility for her openly."],2]
@@ -252,7 +252,7 @@ DKE.chapters = [
   ],
   events:[["Ant Merlin praat oor Jakob.","Aunt Merlin speaks about Jakob."],["April se begrafnis.","April’s funeral."],["Terugflits: die ongeluk met die pap.","Flashback: the porridge accident."]],
   development:["Die rede vir Tina se skuldgevoel word eindelik duidelik.","The reason for Tina’s guilt finally becomes clear."],
-  chars:["tina","merlin","jakob","loisie","april","lettie"], themes:["guilt","poverty"],
+  chars:["tina","merlin","jakob","loisie","april","lettie","maaghretjie"], themes:["guilt","poverty"],
   note:["Die notas sê Jakob se hospitaal was in Van Noodt (een bron) of Kimberley (’n ander). Kyk in jou boek.","The notes place Jakob’s hospital in Van Noodt (one source) or Kimberley (another). Check your book."],
   q:[
     [["Waarom voel Tina skuldig oor wat met Jakob gebeur het?","Why does Tina feel guilty about what happened to Jakob?"],["Sy was te geskok om dadelik te help, en toe sy probeer, het die pot op hom geval. Sy was nog ’n kind, maar sy dink dit was haar skuld.","She was too shocked to help at once, and when she tried, the pot fell on him. She was only a child, but she thinks it was her fault."],3]
@@ -292,7 +292,7 @@ DKE.chapters = [
   ],
   events:[["Tina hoor die waarheid oor Jakob.","Tina learns the truth about Jakob."],["Haar ouers troos haar.","Her parents comfort her."],["Tina vind vrede.","Tina finds peace."]],
   development:["Die verhaal eindig met geborgenheid: Tina aanvaar die verlede en haar plek in albei families.","The story ends in security: Tina accepts the past and her place in both families."],
-  chars:["tina","lettie","at","jakob","buffel","family"], themes:["belonging","acceptance","guilt"],
+  chars:["tina","lettie","at","jakob","buffel","maaghretjie","attie"], themes:["belonging","acceptance","guilt"],
   care:true,
   note:["Die notas beskryf die laaste oomblik verskillend: by die hoenderhokke, of in die bed by haar ma en die kleintjies. Kyk na die slot in jou boek.","The notes describe the final moment differently: by the chicken coops, or in bed with her mother and the little ones. Check the ending in your book."],
   q:[

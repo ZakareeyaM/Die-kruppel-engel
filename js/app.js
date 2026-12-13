@@ -30,6 +30,7 @@
     main.innerHTML = D.pages[r.page](r.arg);
     D.vocabEvents(main);
     D.examEvents(main, function () { render(true); });
+    if (D.afterRender) D.afterRender(main, r);
     document.title = (r.page === "home" ? "" : D.routeLabel(location.hash) + " · ").replace(/^dashboard/, t("Dashboard", "Kontroleskerm")) + "Die kruppel engel";
     window.scrollTo(0, keepScroll === true ? y : 0);
   }
